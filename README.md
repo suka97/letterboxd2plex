@@ -7,7 +7,7 @@ This python script lets you sync your Letterboxd ratings to your Plex server (on
 ## Usefulness
 This script could be useful for:
 
-- Making delete rules based on the more poorly rated movies using [Maintainerr](https://github.com/jorenn92/Maintainerr/tree/main)
+- Making delete rules based on the more poorly rated movies using [Maintainerr](https://github.com/Maintainerr/Maintainerr/tree/main)
 - Using [Plex Meta  Manager](https://metamanager.wiki/en/latest/) for creating poster overlays containing your movie ratings
 
 
@@ -57,11 +57,11 @@ You can find an exaple configuration on *sample_config.yml*
 If you are using this kind of script, it's likely that you are really into the Homelab thing. I also made a few custom scripts for missing functionalities like:
 
 ## maintainerr4telegram
-If you use [Maintainerr](https://github.com/jorenn92/Maintainerr) for automatically deleting movies based on custom filters, this script could be useful. 
+If you use [Maintainerr](https://github.com/Maintainerr/Maintainerr) for automatically deleting movies based on custom filters, this script could be useful. 
 
 Basically this script monitors selected Plex Collections and **sends a Telegram notification** when a new movie is added to them. You can set it to monitor Maintainerr filtered collections, and it will notify you when a movie triggered the filter. 
 
-Currently this functionality is missing from Maintainerr. I've added a [feature request](https://github.com/jorenn92/Maintainerr/issues/914) for this, but in the meantime this will do the trick.
+Currently this functionality is missing from Maintainerr. I've added a [feature request](https://github.com/Maintainerr/Maintainerr/issues/914) for this, but in the meantime this will do the trick.
 
 ### Usage
 Simply run the script with python passing your config file as argument:

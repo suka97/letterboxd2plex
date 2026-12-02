@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 
-# Description: This scripts adds Telegram notifications to [Maintainerr](https://github.com/jorenn92/Maintainerr)
+# Description: This scripts adds Telegram notifications to [Maintainerr](https://github.com/Maintainerr/Maintainerr)
 # Author: Suka97
 # Source: https://github.com/suka97/letterboxd2plex
 
